@@ -1,0 +1,57 @@
+
+body{
+    margin: 30px;
+}
+.chat{
+    display: inline-block;
+    background-color: #075E54;
+    width: 280px;
+    height: auto;
+    border: 2px solid black;
+    border-radius: 2%;
+    padding: 25px;
+    box-shadow: 8px 8px 16px #075E54;
+    margin: 8px;
+}
+.msg{
+    background-color :  #008080;
+    border: 0.5px solid whitesmoke;
+    box-shadow: 8px 8px 16px #008080;
+    border-radius: 5px;
+}
+p{
+    font-weight: 700;
+    color: whitesmoke;
+    font-style: normal;
+}
+button{
+    width: 120px;
+    height: 50px;
+    background-color :#4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 8px 8px 16px gray;
+    font-weight: 700;
+}
+.btn{
+    width: 80px;
+    height: 23px;
+    background-color :#4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 4px 4px 10px gray;
+    font-weight: 700;
+}
+.dlt{
+    width: 80px;
+    height: 23px;
+    background-color :#4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 4px 4px 10px gray;
+    font-weight: 700;
+    
+}
